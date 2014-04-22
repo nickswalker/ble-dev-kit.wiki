@@ -1,5 +1,5 @@
-No | Name | Description
----|------|------------
+No | Name | Description | CC2540 Pin
+---|------|-------------|------------
 1  | UART_TX | UART Interface
 2  | UART_RX | UART Interface
 3  | UART_CTS | UART Interface
@@ -36,5 +36,5 @@ No | Name | Description
 33  | PI11 | Programmable input/output line
 34  | PI12 | Programmable input/output line
 
-Pulled from the [datasheet](http://wiki.microduino.net/images/f/fc/Bluetooth40_en.pdf).
+Pulled from the [HM-10 datasheet](http://wiki.microduino.net/images/f/fc/Bluetooth40_en.pdf) and referenced with the [CC2540 datasheet](http://wiki.microduino.net/images/1/1b/Cc2540_datasheet.pdf).
 [Other sources](http://smart-prototyping.com/Bluetooth-4.0-BLE-Module.html) claim that some of the unconnected pins are PCM audio pins, but this is likely a mistake; the CC2540 does not have audio capabilities. It's possible the site simply typed in the pins from another TI CC2xxx chip that does.
