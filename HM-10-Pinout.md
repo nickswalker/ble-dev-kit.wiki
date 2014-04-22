@@ -36,4 +36,5 @@ No | Name | Description
 33  | PI11 | Programmable input/output line
 34  | PI12 | Programmable input/output line
 
-Pulled from the [datasheet](http://wiki.microduino.net/images/f/fc/Bluetooth40_en.pdf). 
+Pulled from the [datasheet](http://wiki.microduino.net/images/f/fc/Bluetooth40_en.pdf).
+[Other sources](http://smart-prototyping.com/Bluetooth-4.0-BLE-Module.html) claim that some of the unconnected pins are PCM audio pins, but this is likely a mistake; the CC2540 does not have audio capabilities. It's possible the site simply typed in the pins from another TI CC2xxx chip that does.
