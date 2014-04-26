@@ -1,24 +1,24 @@
-No | Name | Description | CC2540 Pin Name (# - Description)
+No | Name | Description | CC2540 Pin Name (Special functions)
 ---|------|-------------|------------
 1  | UART_TX | UART Interface | P1_6 
 2  | UART_RX | UART Interface | P1_7
 3  | UART_CTS | UART Interface | P1_4
-4  | UART_RTS | UART Interface P1_5
+4  | UART_RTS | UART Interface | P1_5
 5  | NC | No connection
 6  | NC | No connection
 7  | NC | No connection | P2_2
-8  | NC | No connection | P2_1
-9  | NC | No connection | P2_0
+8  | NC | No connection | P2_1 (Debug data)
+9  | NC | No connection | P2_0 (Debug clock)
 10  | NC | No connection
 11  | RESETB | Reset if low longer than 100ms | RESET_N
 12  | VCC | 3.3v
 13  | GND | Ground
 14  | GND | Ground
 15  | USB_D- | USB interface | 2
-16  | NC | No connection
-17  | NC | No connection
-18  | NC | No connection
-19  | NC | No connection
+16  | NC | SPI_SS |
+17  | NC | SPI_MOSI
+18  | NC | SPI_MISO
+19  | NC | SPI_CLK
 20  | USB_D+ | USB Interface
 21  | GND | Ground
 22  | GND | Ground
@@ -36,4 +36,5 @@ No | Name | Description | CC2540 Pin Name (# - Description)
 34  | PI11 | Programmable input/output line | P0_0
 
 Pulled from the [HM-10 datasheet](http://www.jnhuamao.cn/bluetooth40_en.rar) and referenced with the [CC2540 datasheet](http://wiki.microduino.net/images/1/1b/Cc2540_datasheet.pdf).
-[Other sources](http://smart-prototyping.com/Bluetooth-4.0-BLE-Module.html) claim that some of the unconnected pins are PCM audio pins, but this is likely a mistake; the CC2540 does not have audio capabilities. It's possible the site simply typed in the pins from another TI CC2xxx chip that does.
+ 
+[Other sources](http://smart-prototyping.com/Bluetooth-4.0-BLE-Module.html) claim that some of the unconnected pins are PCM audio pins, but this seems unlikely.
