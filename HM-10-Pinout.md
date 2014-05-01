@@ -1,4 +1,4 @@
-No | Name | Description | CC2540 Pin Name (Description)
+No | Name | Description | CC2541 Pin Name (Description)
 ---|------|-------------|------------
 1  | UART_TX | UART Interface | P1_6 
 2  | UART_RX | UART Interface | P1_7
@@ -14,12 +14,12 @@ No | Name | Description | CC2540 Pin Name (Description)
 12  | VCC | 3.3v
 13  | GND | Ground
 14  | GND | Ground
-15  | USB_D- | USB interface | 2
+15  | SCL | I2C Interface | 2
 16  | NC | No connection
 17  | NC | No connection
 18  | NC | No connection
 19  | NC | No connection
-20  | USB_D+ | USB Interface
+20  | SDA | I2C Interface | 3
 21  | GND | Ground
 22  | GND | Ground
 23  | PIO0 | System key | P1_3
@@ -35,7 +35,7 @@ No | Name | Description | CC2540 Pin Name (Description)
 33  | PI10 | Programmable input/output line | P0_1
 34  | PI11 | Programmable input/output line | P0_0
 
-Pulled from the [HM-10 datasheet](http://www.jnhuamao.cn/bluetooth40_en.rar) and referenced with the [CC2540 datasheet](http://wiki.microduino.net/images/1/1b/Cc2540_datasheet.pdf).
+Pulled from the [HM-10 datasheet](http://www.jnhuamao.cn/bluetooth40_en.rar) and referenced with the [CC2541 datasheet](http://www.ti.com/lit/ds/symlink/cc2541.pdf). Note that sometime in the middle of 2014, HM-10s started shipping with CC2541s instead of CC2540s. The differences are [minor](http://blog.p-dev.net/?p=191).
 
 To use with the CC Debugger, connect P2_1 (debug clock), P2_2 (debug data), RESETB, GND and VCC (only if you want the debugger to power the board). See the CC Debugger pinout [here](http://www.ti.com/lit/ug/swru197h/swru197h.pdf).
 
