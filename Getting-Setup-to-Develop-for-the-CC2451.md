@@ -13,3 +13,7 @@ Download and install the following:
 Open SmartRF Studio. Make sure your debugger's firmware is up to date. Connect your target hardware to the CC Debugger. If you get a green light, you're good to go.
 
 ### Compile an Example Program
+
+TI annoyingly puts the folder of example projects at the root of your hard drive. Navigate to one, `SimpleBLEPeripheral` is a good start. Open the IAR workspace file. Hit compile. Google the error that appears. TI doesn't recompile the stack with every new version of IAR, so, there'll be a thread of people complaining about it not working. Fix whatever needs to be fixed and recompile.
+
+Your code should upload. You are ready to start developing for the CC2541.
