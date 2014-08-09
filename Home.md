@@ -1,4 +1,4 @@
-### Zero to Hero
+### Zero to Hero (BLE Prototyping on the Cheap)
 
 [Ordering and Assembling]()
 
