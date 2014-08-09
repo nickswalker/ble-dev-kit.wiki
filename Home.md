@@ -8,4 +8,4 @@
 
 [Developing an iOS Companion]()
 
-And if you get stuck, look through these [helpful links].
+And if you get stuck, look through these [helpful links](https://github.com/nickswalker/HM-10-breakout-board/wiki/Helpful-Links).
