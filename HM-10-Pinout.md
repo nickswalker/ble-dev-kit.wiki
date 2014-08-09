@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/nickswalker/HM-10-breakout-board/master/images/hm-10-pinout.png" height="600">
+
 No | Name | Description | CC2541 Pin Name (Description)
 ---|------|-------------|------------
 1  | UART_TX | UART Interface | P1_6 
@@ -37,6 +39,6 @@ No | Name | Description | CC2541 Pin Name (Description)
 
 Pulled from the [HM-10 datasheet](http://www.jnhuamao.cn/bluetooth40_en.rar) and referenced with the [CC2541 datasheet](http://www.ti.com/lit/ds/symlink/cc2541.pdf). Note that sometime in the middle of 2014, HM-10s started shipping with CC2541s instead of CC2540s. The differences are [minor](http://blog.p-dev.net/?p=191).
 
-To use with the CC Debugger, connect P2_1 (debug clock), P2_2 (debug data), RESETB, GND and VCC (only if you want the debugger to power the board). See the CC Debugger pinout [here](http://www.ti.com/lit/ug/swru197h/swru197h.pdf).
+To use with the CC Debugger, connect P2_1 (debug data), P2_2 (debug clock), RESETB, GND and VCC (only if you want the debugger to power the board). See the CC Debugger pinout [here](http://www.ti.com/lit/ug/swru197h/swru197h.pdf).
 
 [Other sources](http://smart-prototyping.com/Bluetooth-4.0-BLE-Module.html) claim that some of the unconnected pins are PCM audio pins. This is false.
