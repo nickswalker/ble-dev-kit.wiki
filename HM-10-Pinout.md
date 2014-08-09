@@ -6,8 +6,8 @@ No | Name | Description | CC2541 Pin Name (Description)
 4  | UART_RTS | UART Interface | P1_5
 5  | NC | No connection
 6  | NC | No connection
-7  | NC | No connection | P2_2 (Debug data)
-8  | NC | No connection | P2_1 (Debug clock)
+7  | NC | No connection | P2_2 (Debug clock)
+8  | NC | No connection | P2_1 (Debug data)
 9  | NC | No connection | P2_0
 10  | NC | No connection
 11  | RESETB | Reset if low longer than 100ms | RESET_N
