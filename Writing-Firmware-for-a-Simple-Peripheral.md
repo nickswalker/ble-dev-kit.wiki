@@ -7,4 +7,7 @@ TI's example projects are densely documented, to the point that it can actually 
 **OnBoard.c** defines the capabilities of the evaluation hardware. If you specify that you're building your code to run on any of TI's first party dev-kits, you'll have access to a bunch of helpful functions already.
 **Main.c** is the entry point for the application and initializes the hardware and operating system abstraction layers.
 **OSAL.c** starts all of the processes needed to manage the BLE stack. Your application process will be initialized at the very bottom.
-**SimplePeripheral.c/.h**
+**SimpleProfile.c/.h** defines the GATT configuration of a given profile.
+**SimplePeripheral.c/.h** contain lot of callbacks and such that actually define the way the peripheral will work. The init function should be your main starting place for writing any application specific code.
+
+Okay, great! So what API do we use
