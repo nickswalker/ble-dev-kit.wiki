@@ -12,7 +12,7 @@ Provider of Raspberry Pi based iBeacon devkits. They maintain an interesting [bl
 #### [Coin BLE Dev Kit](https://github.com/CoinApps)
 Arduino Pro Mini with a bare CC2540 to provide serial over BLE. Their [wiki](https://github.com/CoinApps/arduino-ble-dev-kit/wiki/_pages) is full of useful information.
 #### [OS CC2450](http://blog.p-dev.net)
-Project to create better firmware for the HM-10. The dev blog includes useful photos, ongoing research and even some [schematics](http://blog.p-dev.net/?p=93).
+Project to create better firmware for the HM-10. The dev blog includes useful photos, ongoing research and even some [schematics](http://blog.p-dev.net/?p=93). The approach taken is very different than this project. He's writing code for an external [MCU configuration](http://processors.wiki.ti.com/index.php/CC254X_WITH_EXT_MCU) and using the CC2541 simply as a network processor. This has the benefit of not requiring the end user to have IAR, but has a larger footprint than an all on-board approach.
 #### [JY MCU](http://www.fasttech.com/products/1129102)
 Buy this board, if all you want is a UART serial connection from a HM-10. Do note that this is at 3 volts. If you need 5, you'll want to build the breakout yourself.
 #### [Biscuit](https://github.com/RedBearLab/Biscuit)
