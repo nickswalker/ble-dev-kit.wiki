@@ -1,5 +1,5 @@
 You'll need:
-* Something with a CC2541 on it (i.e. HM-10 or [TI Sensor Tag](http://www.ti.com/tool/cc2541dk-sensor))
+* Something with a CC2541 on it (e.g. HM-10 or [TI Sensor Tag](http://www.ti.com/tool/cc2541dk-sensor))
 * A [CCDebugger](http://www.ti.com/tool/cc-debugger)
 
 Download and install the following:
