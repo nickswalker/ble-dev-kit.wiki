@@ -1,10 +1,10 @@
 ### Zero to Hero (BLE Prototyping on the Cheap)
 
-[Ordering and Assembling]()
+[Ordering and Assembly]()
 
-[Getting Setup to Program](https://github.com/nickswalker/HM-10-breakout-board/wiki/Getting-Set-Up-to-Develop-for-the-CC2451)
+[Getting Set up to Program](https://github.com/nickswalker/HM-10-breakout-board/wiki/Getting-Set-up-to-Develop-for-the-CC2451)
 
-[Developing a Simple Profile](https://github.com/nickswalker/HM-10-breakout-board/wiki/Writing-Firmware-for-a-Simple-Peripheral)
+[Developing a Simple Peripheral Profile](https://github.com/nickswalker/HM-10-breakout-board/wiki/Writing-Firmware-for-a-Simple-Peripheral)
 
 [Developing an iOS Companion]()
 
