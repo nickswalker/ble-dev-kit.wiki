@@ -1,0 +1,1 @@
+We're going to be making a simple BLE profile for a [not-so-theoretical](https://github.com/nickswalker/tick) alarm clock. First, let's do some thinking about what [services](https://developer.bluetooth.org/gatt/services/Pages/ServicesHome.aspx) our profile will provide. We'll definitely need to make the time available.
